@@ -1,0 +1,37 @@
+# evrycallnote configuration
+# Copy to ~/.evrycallnote/config.toml and fill in your values
+# Secrets (API keys, tokens) go in your OS keychain, NOT here
+
+[app]
+mode = "local"              # local | remote
+theme = "dark"
+
+[server]
+url = "http://100.x.x.x:8000"  # Tailscale IP of your GPU server
+
+[recording]
+format = "wav"
+sample_rate = 16000
+
+[transcription]
+whisper_bin = "whisper-cli"     # path or command name
+model = "large-v3"             # large-v3 | medium | small
+language = "auto"              # auto | pt | en
+
+[diarization]
+enabled = true
+
+[summarization]
+engine = "ollama"              # ollama | claude | openai
+model = "llama3.1:8b"
+
+[output]
+vault_path = "~/Documents/vault"
+note_dir = "research/meetings"
+auto_export = true
+
+[retention]
+local_days = 7                 # delete local WAV after N days (0 = keep forever)
+
+[notifications]
+webhook_url = ""               # optional: discord, slack, n8n webhook

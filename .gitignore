@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Build
+target/
+dist/
+build/
+*.AppImage
+*.dmg
+
+# Tauri
+src-tauri/target/
+src-tauri/gen/
+
+# Python
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Config (NEVER commit secrets)
+*.toml
+!config.example.toml
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Audio/recordings
+*.wav
+*.mp3
+*.opus
+*.flac
+recordings/
+
+# Models
+models/
+*.bin
+*.gguf
